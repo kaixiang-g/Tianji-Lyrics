@@ -2,7 +2,7 @@
 
 在 Windows 桌面和任务栏同步看歌词，也可以使用悬浮窗或全屏模式。支持 **汽水音乐、QQ 音乐、网易云音乐** 的 Windows 客户端。
 
-**[下载天际歌词 v1.7.7 · Windows x64](https://github.com/kaixiang-g/Tianji-Lyrics/releases/download/v1.7.7/Tianji-Lyrics-v1.7.7-win-x64.zip)**　·　[查看发布说明](https://github.com/kaixiang-g/Tianji-Lyrics/releases/tag/v1.7.7)
+**[下载天际歌词 v1.7.8 · Windows x64](https://github.com/kaixiang-g/Tianji-Lyrics/releases/download/v1.7.8/Tianji-Lyrics-v1.7.8-win-x64.zip)**　·　[查看发布说明](https://github.com/kaixiang-g/Tianji-Lyrics/releases/tag/v1.7.8)
 
 适用于 Windows 10 / 11 64 位，需要 .NET Framework 4.8。此仓库仅分发程序和使用说明。
 
@@ -20,7 +20,9 @@
 
 - **只看任务栏**　在桌面模式下取消「桌面歌词」，星空和波浪会保留。如果还开着悬浮窗，点「隐藏悬浮窗」将它收起。
 - **调位置**　按住任务栏主句左右拖动，点右边的小锁后，鼠标点击会穿透到系统任务栏。锁定后也能从托盘菜单的「任务栏歌词位置」拖动滑块，或选靠左、居中、靠右。
-- **调动效**　「任务栏动效」控制流光、气泡、上下换句和细波浪。「任务栏显示前后句」控制左右两侧的歌词，空间不足时会自动收起。
+- **调配色和高光**　在悬浮窗按 **Ctrl + P** 调色，任务栏会沿用桌面配色。浅色任务栏使用细描边。开启「任务栏动效」后，单色歌词也会有随演唱进度移动的白色高光，暂停时高光会停住。
+- **隐藏两侧歌词**　取消勾选「两侧漂浮歌词」，悬浮窗、桌面和任务栏会一起隐藏前后句，主句和翻译不受影响。
+- **只隐藏任务栏的前后句**　保持「两侧漂浮歌词」开启，单独取消「任务栏显示前后句」。重新打开总开关后，程序仍会记住这个选择。
 - **暂时隐藏**　两项都取消后，仍可从托盘重新开启。双击托盘图标可返回悬浮窗，任务栏歌词保持原来的开关状态。
 
 ## 如何调整动画刷新
@@ -68,7 +70,7 @@
 
 | 文件 | SHA-256 |
 | --- | --- |
-| Tianji-Lyrics-v1.7.7-win-x64.zip | `3ffebb7043453156f5b3c753894f379d983027b55d70c5ef40fc53a7f00f79a0` |
-| 天际歌词-多播放器版.exe | `b81e114eba0a6a2ae8fde6e49a183625b89a29acf72e71671ec16c2b8980ee2c` |
+| Tianji-Lyrics-v1.7.8-win-x64.zip | `51636779dd676b9a4ed216c8f56b05a174f0bd3af646565d786046a331d7edf7` |
+| 天际歌词-多播放器版.exe | `9b58b84ef31c00121b6ae029b0facaded4b671596fa8d8bce95029784dd5b8c1` |
 
 网易云播放时钟的识别思路参考了 [netease-lyric-api](https://github.com/maker114/netease-lyric-api)。本版使用独立的 C# 实现。
